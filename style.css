@@ -1,0 +1,131 @@
+/* Fonts: stick to CSS-safe */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #0b0b0b; /* deep black */
+  color: #f2f2f2;
+    padding-left: 1em;
+    padding-right: 1em;
+  line-height: 1.6;
+}
+
+/* Headers larger than body text */
+h1, h2, h3 {
+  font-family: Impact, Arial Black, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #ffd700; /* gold */
+  text-shadow: 0 0 8px rgba(255,215,0,0.6);
+}
+h1 { font-size: 2.2rem;   padding-left: 1em;}
+h2 { font-size: 2rem; margin-top: 1.5em; }
+h3 { font-size: 1.6rem; }
+
+/* Center and size the logo */
+.logo {
+  display: block;
+  margin: 0 auto 1rem auto; 
+  width: 100%;/* centers and adds spacing below */
+  max-width: 500px;         /* optional: cap size for large screens */
+  height: auto;
+}
+
+
+/* Subtle bling vibe */
+.subtitle {
+  color: #ccc;
+  font-size: 1rem;
+  margin-top: 0.3em;
+    margin-left: 8px;
+}
+.booking-link a {
+  color: #ffd700;
+    padding-left: 1em;
+  font-weight: bold;
+  text-decoration: none;
+  margin-left: 3px;
+}
+.booking-link a:hover {
+      padding-left: 1em;
+  text-decoration: underline;
+}
+.payment-note {
+      padding-left: 1em;
+  font-size: 0.9rem;
+  color: #aaa;
+  margin-top: 0.5em;
+}
+/* Spotlight section with mic background */
+.spotlight {
+  position: relative;
+  overflow: hidden;
+  background: #0b0b0b; /* dark backdrop */
+  padding: 3em 1.5em;
+}
+
+/* Add the mic image as a decorative background */
+.spotlight::after {
+  content: "";
+  position: absolute;
+  top: 10%;
+  right: -15%; /* push slightly off screen for style */
+  width: 300px;   /* adjust size as needed */
+  height: 300px;
+  background: url("RedMic_HighlyFavored.png") no-repeat center/contain;
+  opacity: 0.75;  /* subtle so text is readable */
+  pointer-events: none; /* keeps it non-interactive */
+  z-index: 0;
+}
+
+/* Ensure text sits above the mic */
+.spotlight-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+}
+
+.spotlight .section-title {
+  font-size: 2rem;
+  color: #ffd700; /* gold accent */
+  margin-bottom: 0.5em;
+}
+.spotlight p {
+  color: #f2f2f2;
+  margin-bottom: 1em;
+}
+
+
+/* Sections */
+.section {
+  padding: 2em 1.5em;
+  border-bottom: 1px solid rgba(255,215,0,0.2);
+}
+.section-title {
+  margin-bottom: 0.5em;
+}
+
+/* Lists */
+ul {
+  list-style: none;
+  padding: 0;
+}
+ul li {
+  margin: 0.5em 0;
+  padding-left: 1em;
+  position: relative;
+}
+ul li::before {
+  content: "✦";
+  position: absolute;
+  left: 0;
+  color: #ffd700;
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 1.5em;
+  font-size: 0.85rem;
+  color: #777;
+  border-top: 1px solid rgba(255,215,0,0.2);
+}
